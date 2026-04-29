@@ -359,12 +359,13 @@ input {
   flex-direction: column;
   gap: 1.5rem;
   width: 100%;
-  max-width: 1200px;
+  max-width: 1800px;
 }
 
 @media (min-width: 1024px) {
   .tactic-grid {
     flex-direction: row;
+    align-items: flex-start;
   }
 }
 
@@ -374,6 +375,8 @@ input {
   display: flex;
   flex-direction: column;
   gap: 1.5rem;
+  min-width: 250px;
+  max-width: 320px;
 }
 
 .formation-btns {
@@ -440,9 +443,10 @@ input {
 }
 
 .pitch-container {
-  flex: 2;
+  flex: 4;
   position: relative;
   width: 100%;
+  min-height: 500px;
   aspect-ratio: 2/3;
   background-color: var(--pitch-green-1);
   background-image: repeating-linear-gradient(to bottom,
@@ -554,7 +558,7 @@ input {
   transform: translate(-50%, -50%);
   display: flex;
   flex-direction: column;
-  items-align: center;
+  align-items: center;
   justify-content: center;
   z-index: 10;
 }
